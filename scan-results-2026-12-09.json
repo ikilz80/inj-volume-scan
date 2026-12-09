@@ -1,0 +1,296 @@
+{
+  "window": {
+    "startISO": "2026-12-08T10:37:42.062Z",
+    "endISO": "2026-12-09T10:37:42.062Z"
+  },
+  "totalVolume": 26685290.467211768,
+  "executions": 58393,
+  "cappedMarkets": [
+    "ENA/USDC PERP",
+    "BTC/USDC PERP",
+    "UNI/USDC PERP",
+    "CVX/USDC PERP",
+    "AAVE/USDC PERP",
+    "FARTCOIN/USDC PERP",
+    "BNB/USDC PERP",
+    "APE/USDC PERP",
+    "HYPE/USDC PERP",
+    "RPL/USDC PERP",
+    "INJ/USDC PERP",
+    "STRK/USDC PERP",
+    "WLD/USDC PERP",
+    "NEAR/USDC PERP",
+    "SPCX/USDC PERP",
+    "NVDA/USDC PERP",
+    "ETH/USDC PERP",
+    "MNT/USDC PERP",
+    "FIL/USDC PERP",
+    "WETH/USDC",
+    "INJ/USDC"
+  ],
+  "topMakers": [
+    {
+      "account": "inj153qe0dyptkl08lv7wwned9uyuckjrv2vqh3k4v",
+      "volume": 3147845.9143339996,
+      "share": 11.796183812208302,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "account": "inj1gw2s9av6v0tf272ak3hwdjej052a3t05z52lfc",
+      "volume": 3128681.4433054943,
+      "share": 11.724367202034795,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1vhm32nzzdcdqhes0jcj72gzh3nw94qtd8reddg",
+      "volume": 3054167.8130589984,
+      "share": 11.44513610152251,
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "account": "inj1xm86qlml0a4pmjcxqzzwq8nn5zlazzzu2s80e4",
+      "volume": 3049687.2438030015,
+      "share": 11.428345693108172,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1gpa6yyvdhyy8a3g804hrwfcqfa7tstguvw5vze",
+      "volume": 2889195.4177569994,
+      "share": 10.826921375680566,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1dwcvheg4lcelsmc8aykeuh5x9fwlyqw49n8ms7",
+      "volume": 2732006.7428290015,
+      "share": 10.237875230122826,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "account": "inj1zdx60jh278g569h44w08je9hwn7k00t9tlcve5",
+      "volume": 2597096.3641915,
+      "share": 9.732314390141466,
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "account": "inj12x4crr9qrr44hqwwe2qaj4vlm6y0pn5ewmdxd7",
+      "volume": 2491688.9541664994,
+      "share": 9.337312468935046,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1na78ewjvynwhffwr3mmzqh9qap63lw53w5rx9x",
+      "volume": 2393954.7666015006,
+      "share": 8.971065050024297,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "account": "inj12stwq95jet57edcu4a65r48r46s9rzrs938n8k",
+      "volume": 610609.3325095997,
+      "share": 2.288186944263754
+    },
+    {
+      "account": "inj1qudwd0xh0338e6jwj73uh7cypj257vp5kvcvxp",
+      "volume": 36997.037582499994,
+      "share": 0.13864206435361187
+    },
+    {
+      "account": "inj1exyaj8xflhqvrs5x30lxms4egya4v527tzu2xq",
+      "volume": 28286.768955000014,
+      "share": 0.10600135302913784
+    },
+    {
+      "account": "inj1l364lzl5mmmxqj5zrpymh2ngr2n9nqngxs9tug",
+      "volume": 25751.524620999997,
+      "share": 0.09650082187653497
+    },
+    {
+      "account": "inj1l4u0q20c0xxtylsxegqz332nnzwz04xwj6l4k7",
+      "volume": 25501.971684000004,
+      "share": 0.09556565147879612
+    },
+    {
+      "account": "inj1t3es0ct69y069nd2udazmthxjv3f7z8440gg2u",
+      "volume": 20016.845000000067,
+      "share": 0.07501078178105192
+    }
+  ],
+  "topTakers": [
+    {
+      "account": "inj1vhm32nzzdcdqhes0jcj72gzh3nw94qtd8reddg",
+      "volume": 3472438.029005498,
+      "share": 13.012554737869857
+    },
+    {
+      "account": "inj1zdx60jh278g569h44w08je9hwn7k00t9tlcve5",
+      "volume": 3440469.3734639995,
+      "share": 12.892755946169318
+    },
+    {
+      "account": "inj12x4crr9qrr44hqwwe2qaj4vlm6y0pn5ewmdxd7",
+      "volume": 2969552.5745374965,
+      "share": 11.12805040734403
+    },
+    {
+      "account": "inj1na78ewjvynwhffwr3mmzqh9qap63lw53w5rx9x",
+      "volume": 2881274.6892639995,
+      "share": 10.797239373520117
+    },
+    {
+      "account": "inj1xm86qlml0a4pmjcxqzzwq8nn5zlazzzu2s80e4",
+      "volume": 2873790.0307405004,
+      "share": 10.769191492487323
+    },
+    {
+      "account": "inj1dwcvheg4lcelsmc8aykeuh5x9fwlyqw49n8ms7",
+      "volume": 2639131.911063,
+      "share": 9.88983767782368
+    },
+    {
+      "account": "inj1gpa6yyvdhyy8a3g804hrwfcqfa7tstguvw5vze",
+      "volume": 2522056.288853002,
+      "share": 9.451110498316869
+    },
+    {
+      "account": "inj153qe0dyptkl08lv7wwned9uyuckjrv2vqh3k4v",
+      "volume": 2465520.9860130004,
+      "share": 9.239251073704397
+    },
+    {
+      "account": "inj1gw2s9av6v0tf272ak3hwdjej052a3t05z52lfc",
+      "volume": 2223483.8422775017,
+      "share": 8.332245230792964
+    },
+    {
+      "account": "inj1ntzp6egl4z6e7gfmvsc63mh8ee5h4m2xqhn3lk",
+      "volume": 51289.79828999996,
+      "share": 0.192202510791553
+    },
+    {
+      "account": "inj1y3r2esp3udysuvshtpk4c4vhy58dg42dmrv5wl",
+      "volume": 41536.11735859545,
+      "share": 0.15565173408785227
+    },
+    {
+      "account": "inj1exyaj8xflhqvrs5x30lxms4egya4v527tzu2xq",
+      "volume": 36961.15355100002,
+      "share": 0.13850759314917035
+    },
+    {
+      "account": "inj1euqh6njuryxflrjzd8x4fyd6kc4l5xjnn7qzqw",
+      "volume": 30653.66165100001,
+      "share": 0.11487100613974646
+    },
+    {
+      "account": "inj1dgnp7ghe7cuwvatwlcz2xk64k8wevdjf8smafu",
+      "volume": 28292.15963,
+      "share": 0.1060215539522142
+    },
+    {
+      "account": "inj1jvrnhahdsnusj0uk75ja5m9ct9mkkawk5hat48",
+      "volume": 20563.312171000005,
+      "share": 0.0770586034889377
+    }
+  ],
+  "fleet": [
+    {
+      "account": "inj153qe0dyptkl08lv7wwned9uyuckjrv2vqh3k4v",
+      "volume": 3147845.9143339996,
+      "share": 11.796183812208302,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "account": "inj1gw2s9av6v0tf272ak3hwdjej052a3t05z52lfc",
+      "volume": 3128681.4433054943,
+      "share": 11.724367202034795,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1vhm32nzzdcdqhes0jcj72gzh3nw94qtd8reddg",
+      "volume": 3054167.8130589984,
+      "share": 11.44513610152251,
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "account": "inj1xm86qlml0a4pmjcxqzzwq8nn5zlazzzu2s80e4",
+      "volume": 3049687.2438030015,
+      "share": 11.428345693108172,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1gpa6yyvdhyy8a3g804hrwfcqfa7tstguvw5vze",
+      "volume": 2889195.4177569994,
+      "share": 10.826921375680566,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1dwcvheg4lcelsmc8aykeuh5x9fwlyqw49n8ms7",
+      "volume": 2732006.7428290015,
+      "share": 10.237875230122826,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "account": "inj1zdx60jh278g569h44w08je9hwn7k00t9tlcve5",
+      "volume": 2597096.3641915,
+      "share": 9.732314390141466,
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "account": "inj12x4crr9qrr44hqwwe2qaj4vlm6y0pn5ewmdxd7",
+      "volume": 2491688.9541664994,
+      "share": 9.337312468935046,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "account": "inj1na78ewjvynwhffwr3mmzqh9qap63lw53w5rx9x",
+      "volume": 2393954.7666015006,
+      "share": 8.971065050024297,
+      "firstSeen": "2026-11-30"
+    }
+  ],
+  "fleetInvolved": 25664679.761520986,
+  "fleetBothSides": 25307362.62374398,
+  "organic": 1020610.7056915879,
+  "fleetMarkets": 301,
+  "topOrganicMarkets": [
+    {
+      "ticker": "INJ/USDC",
+      "volume": 106260.49228676895
+    },
+    {
+      "ticker": "ZETA/USDC PERP",
+      "volume": 49240.642064000014
+    },
+    {
+      "ticker": "AAVE/USDC PERP",
+      "volume": 48644.404180000165
+    },
+    {
+      "ticker": "C/USDC PERP",
+      "volume": 45575.938100000036
+    },
+    {
+      "ticker": "LULU/USDC PERP",
+      "volume": 38666.225419999995
+    },
+    {
+      "ticker": "WETH/USDC",
+      "volume": 38205.65479990997
+    },
+    {
+      "ticker": "hINJ/INJ",
+      "volume": 33737.52627409992
+    },
+    {
+      "ticker": "GME/USDC PERP",
+      "volume": 31442.13843000001
+    },
+    {
+      "ticker": "NVDA/USDC PERP",
+      "volume": 26833.963459999948
+    },
+    {
+      "ticker": "TSLA/USDC PERP",
+      "volume": 26163.31364
+    }
+  ]
+}
